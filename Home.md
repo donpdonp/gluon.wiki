@@ -21,3 +21,8 @@
 ```
 {"type":"irc.join","network":"freenode","channel":"#zrobo"}
 ```
+* irc.privmsg
+```
+ {"type":"irc.privmsg","network":"freenode","nick":"onewheelskyward","channel":"
+#pdxbots","message":"!ansiintensity"}
+```
