@@ -8,6 +8,9 @@
 ### VM
 * vm.list
 * vm.add
+```
+{"type":"vm.add","name":"bubble1","url":"https://gist.github.com/donpdonp/991537c4294489ea61d2"}
+```
 
 ### IRC
 * irc.connect
