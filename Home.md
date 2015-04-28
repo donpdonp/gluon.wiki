@@ -1,5 +1,7 @@
 ```
 { "type": "vm.list"
+  "sender": "system",
+  "payload": { }
 }
 ```
 
@@ -9,7 +11,9 @@
 * vm.list
 * vm.add
 ```
-{"type":"vm.add","name":"bubble1","url":"https://gist.github.com/donpdonp/991537c4294489ea61d2"}
+{"type":"vm.add",
+ payload: {"name":"dump","url":"https://gist.github.com/donpdonp/991537c4294489ea61d2"}
+}
 ```
 
 ### IRC
