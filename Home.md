@@ -1,6 +1,6 @@
 ```json
 { "method": "vm.list",
-  "owner": "",
+  "owner": "bob",
   "params": {
   }
 }
