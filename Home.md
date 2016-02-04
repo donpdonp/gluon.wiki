@@ -1,7 +1,8 @@
-```
-{ "type": "vm.list"
-  "sender": "system",
-  "payload": { }
+```json
+{ "method": "vm.list",
+  "owner": "",
+  "params": {
+  }
 }
 ```
 
@@ -10,7 +11,7 @@
 ### VM
 * vm.list
 * vm.add
-```
+```json
 { "type":"vm.add",
   "payload": {"name":"dump",
               "url":"https://gist.github.com/donpdonp/991537c4294489ea61d2"
